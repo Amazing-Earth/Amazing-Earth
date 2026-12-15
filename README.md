@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Building+systems%2C+desktop+utilities+%26+engineering+automation;Python+%C2%B7+TypeScript+%C2%B7+C%2B%2B+%C2%B7+PowerShell;Clean+architecture%2C+native+speed%2C+zero+bloat" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Systems+Engineering+%C2%B7+Desktop+Utilities+%C2%B7+Automation;Python+%C2%B7+TypeScript+%C2%B7+C%2B%2B+%C2%B7+PowerShell;Clean+architecture%2C+native+speed%2C+zero+bloat" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -128,22 +128,6 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
-
-## 3D Contribution Horizon
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="OverlordSystems 3D Contribution Graph" />
-  </picture>
-</p>
-
-## GitHub Telemetry
-
-<p align="center">
-  <img src="./assets/github-metrics.svg" alt="OverlordSystems GitHub Metrics" />
 </p>
 
 <p align="center">
