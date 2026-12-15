@@ -84,19 +84,19 @@
   <tr>
     <td width="50%" valign="top">
       <h3>⚡ Desktop Utilities</h3>
-      <p>Standalone, zero-bloat Windows desktop tools built for fast execution, clean interfaces, and everyday reliability.</p>
+      <p>Standalone, zero-bloat Windows desktop tools built for fast execution and everyday reliability.</p>
       <p><code>Python</code> · <code>Desktop UI</code> · <code>Win32</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>📐 Engineering &amp; CAD Automation</h3>
-      <p>Precision translation, geometry handling, and scripted workflows that bridge CAD assemblies and production pipelines.</p>
+      <p>Precision CAD translation, geometry parsing, and scripted workflows for production pipelines.</p>
       <p><code>Python</code> · <code>Automation</code> · <code>Tooling</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🛠️ Developer Tooling &amp; CLI</h3>
-      <p>Command-line runners, file processors, and local-first utilities designed for repeatable engineering workflows.</p>
+      <p>Command-line runners, file processors, and local-first utilities for repeatable workflows.</p>
       <p><code>TypeScript</code> · <code>PowerShell</code> · <code>CLI</code></p>
     </td>
     <td width="50%" valign="top">
@@ -128,12 +128,4 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</p>
-
-<p align="center">
-  <sub><strong>OverlordSystems</strong> · Engineered for clarity, speed &amp; automation</sub>
 </p>
