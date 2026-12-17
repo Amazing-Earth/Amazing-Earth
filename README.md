@@ -1,5 +1,5 @@
 <!--
-  OverlordSystems (@OverlordSystems) — GitHub Profile
+  Amazing-Earth (@Amazing-Earth) — GitHub Profile
   Style: Cyberpunk Command Center + subtle Synthwave accents
   Focus: Millwright · Senior Automation Technician turned Vibe Coder · AI Orchestration · Sandboxes · Industrial Software
 -->
@@ -8,7 +8,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-dark.svg" width="100%" alt="OverlordSystems — Millwright & Senior Automation Technician turned Vibe Coder" />
+    <img src="./assets/hero-dark.svg" width="100%" alt="Amazing-Earth — Millwright & Senior Automation Technician turned Vibe Coder" />
   </picture>
 </p>
 
@@ -17,14 +17,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OverlordSystems">
-    <img src="https://img.shields.io/badge/GitHub-OverlordSystems-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0f19" alt="GitHub — OverlordSystems" />
+  <a href="https://github.com/Amazing-Earth">
+    <img src="https://img.shields.io/badge/GitHub-Amazing--Earth-22D3EE?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0f19" alt="GitHub — Amazing-Earth" />
   </a>
-  <a href="https://github.com/OverlordSystems?tab=repositories">
+  <a href="https://github.com/Amazing-Earth?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-Explore-8B5CF6?style=for-the-badge&logo=git&logoColor=white&labelColor=0b0f19" alt="Repositories" />
   </a>
-  <a href="https://github.com/OverlordSystems?tab=followers">
-    <img src="https://img.shields.io/github/followers/OverlordSystems?label=Followers&style=for-the-badge&color=EC4899&labelColor=0b0f19" alt="GitHub Followers" />
+  <a href="https://github.com/Amazing-Earth?tab=followers">
+    <img src="https://img.shields.io/github/followers/Amazing-Earth?label=Followers&style=for-the-badge&color=EC4899&labelColor=0b0f19" alt="GitHub Followers" />
   </a>
 </p>
 
@@ -96,8 +96,8 @@
 
 ## Connect
 
-[![GitHub](https://img.shields.io/badge/-@OverlordSystems-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/OverlordSystems)
-[![Repositories](https://img.shields.io/badge/-Repositories-8B5CF6?style=flat-square&logo=git&logoColor=white)](https://github.com/OverlordSystems?tab=repositories)
+[![GitHub](https://img.shields.io/badge/-@Amazing--Earth-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Amazing-Earth)
+[![Repositories](https://img.shields.io/badge/-Repositories-8B5CF6?style=flat-square&logo=git&logoColor=white)](https://github.com/Amazing-Earth?tab=repositories)
 <!-- CUSTOMIZE: Add Portfolio, X, LinkedIn, Discord, or Email badges here
 [![Portfolio](https://img.shields.io/badge/-Portfolio-22D3EE?style=flat-square&logo=googlechrome&logoColor=black)](https://your-portfolio.dev)
 [![X](https://img.shields.io/badge/-@your_handle-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/your_handle)
