@@ -77,7 +77,7 @@
 ## Toolbox
 
 <p align="center">
-  <img src="https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/-Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
   <img src="https://img.shields.io/badge/-AI_Agents-8B5CF6?style=flat-square&logo=openai&logoColor=white" alt="AI Agents" />
   <img src="https://img.shields.io/badge/-MCP-0EA5E9?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
