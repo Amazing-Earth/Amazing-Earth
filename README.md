@@ -26,6 +26,9 @@
   <a href="https://github.com/Amazing-Earth?tab=followers">
     <img src="https://img.shields.io/github/followers/Amazing-Earth?label=Followers&style=for-the-badge&color=EC4899&labelColor=0b0f19" alt="GitHub Followers" />
   </a>
+  <a href="https://www.skills.google/public_profiles/7e1bde8e-f58a-4c73-a711-89bf517874e3">
+    <img src="https://img.shields.io/badge/Google_Skills-Profile-4285F4?style=for-the-badge&logo=google&logoColor=white&labelColor=0b0f19" alt="Google Skills Profile" />
+  </a>
 </p>
 
 <p align="center">
@@ -98,6 +101,7 @@
 
 [![GitHub](https://img.shields.io/badge/-@Amazing--Earth-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Amazing-Earth)
 [![Repositories](https://img.shields.io/badge/-Repositories-8B5CF6?style=flat-square&logo=git&logoColor=white)](https://github.com/Amazing-Earth?tab=repositories)
+[![Google Skills](https://img.shields.io/badge/-Google_Skills-4285F4?style=flat-square&logo=google&logoColor=white)](https://www.skills.google/public_profiles/7e1bde8e-f58a-4c73-a711-89bf517874e3)
 <!-- CUSTOMIZE: Add Portfolio, X, LinkedIn, Discord, or Email badges here
 [![Portfolio](https://img.shields.io/badge/-Portfolio-22D3EE?style=flat-square&logo=googlechrome&logoColor=black)](https://your-portfolio.dev)
 [![X](https://img.shields.io/badge/-@your_handle-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/your_handle)
