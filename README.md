@@ -26,13 +26,16 @@
   <a href="https://github.com/Amazing-Earth?tab=followers">
     <img src="https://img.shields.io/github/followers/Amazing-Earth?label=Followers&style=for-the-badge&color=EC4899&labelColor=0b0f19" alt="GitHub Followers" />
   </a>
-  <a href="https://www.skills.google/public_profiles/7e1bde8e-f58a-4c73-a711-89bf517874e3">
-    <img src="https://img.shields.io/badge/Google_Skills-Profile-4285F4?style=for-the-badge&logo=google&logoColor=white&labelColor=0b0f19" alt="Google Skills Profile" />
-  </a>
 </p>
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <a href="https://www.skills.google/public_profiles/7e1bde8e-f58a-4c73-a711-89bf517874e3">
+    <img src="./assets/google-skills-btn.svg" width="360" alt="Google Skills — View Public Profile &amp; Badges" />
+  </a>
 </p>
 
 > Millwright & Senior Automation Technician turned Vibe Coder — combining a hands-on foundation in mechanical and industrial automation with AI coding agents, sandboxes, and rapid vibecoding to build practical tools and industrial software.

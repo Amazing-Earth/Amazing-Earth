@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 56" width="380" height="56" role="img" aria-label="Google Skills — Public Profile &amp; Badges">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#11182c" />
+      <stop offset="100%" stop-color="#0b0f19" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="pillGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.22" />
+    </linearGradient>
+    <filter id="glow" x="-6%" y="-24%" width="112%" height="148%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Subtle gradient border halo -->
+  <rect x="4" y="4" width="372" height="48" rx="10" fill="none" stroke="url(#borderGrad)" stroke-width="2" opacity="0.45" filter="url(#glow)" />
+
+  <!-- Main button surface -->
+  <rect x="4" y="4" width="372" height="48" rx="10" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5" />
+
+  <!-- Top inner sheen -->
+  <line x1="16" y1="5.5" x2="364" y2="5.5" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1" />
+
+  <!-- Left circular Google badge -->
+  <circle cx="34" cy="28" r="16" fill="#ffffff" />
+  <g transform="translate(22, 16)">
+    <path fill="#4285F4" d="M23.52 12.27c0-.85-.08-1.68-.22-2.48H12v4.69h6.46a5.52 5.52 0 0 1-2.4 3.62v3.01h3.88c2.27-2.09 3.58-5.17 3.58-8.84z" />
+    <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.9l-3.88-3.01c-1.08.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95H1.28v3.1A12 12 0 0 0 12 24z" />
+    <path fill="#FBBC05" d="M5.29 14.29A7.21 7.21 0 0 1 4.91 12c0-.8.14-1.57.38-2.29v-3.1H1.28A12 12 0 0 0 0 12c0 1.94.46 3.77 1.28 5.39l4.01-3.1z" />
+    <path fill="#EA4335" d="M12 4.76c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.28 6.61l4.01 3.1C6.23 6.87 8.88 4.76 12 4.76z" />
+  </g>
+
+  <!-- Label & subtitle -->
+  <text x="62" y="25.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.1" fill="#f8fafc">GOOGLE SKILLS</text>
+  <text x="62" y="40.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.2" fill="#22d3ee">Public Profile &amp; Badges</text>
+
+  <!-- Right pill arrow -->
+  <rect x="292" y="15" width="70" height="26" rx="13" fill="url(#pillGrad)" stroke="url(#borderGrad)" stroke-width="1" />
+  <text x="319" y="32" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.6" fill="#f8fafc" text-anchor="middle">VIEW</text>
+  <path d="M343 24 L348 28 L343 32 M338 28 L348 28" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
