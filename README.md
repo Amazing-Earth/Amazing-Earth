@@ -51,6 +51,22 @@
 - **Vibecoded Utilities**: Clean, local-first desktop tools and studios built end-to-end through AI-assisted orchestration.
 - **Automation Workflows**: Connecting scripts, local apps, and AI agents to cut out repetitive manual work.
 
+## Featured Project
+
+<table>
+  <tr>
+    <td valign="top">
+      <h3>🎬 <a href="https://github.com/Amazing-Earth/media-optimizer">Media Optimizer</a></h3>
+      <p>A free Windows app that shrinks your movie and TV library with HandBrake, checks every result before it replaces anything, and syncs subtitles to the speech. Local-first, GPL-3.0.</p>
+      <p>
+        <a href="https://github.com/Amazing-Earth/media-optimizer/releases"><img src="https://img.shields.io/github/downloads/Amazing-Earth/media-optimizer/total?style=for-the-badge&label=Downloads&color=22C55E&labelColor=0b0f19" alt="Downloads" /></a>
+        <a href="https://github.com/Amazing-Earth/media-optimizer/releases/latest"><img src="https://img.shields.io/github/v/release/Amazing-Earth/media-optimizer?style=for-the-badge&label=Latest&color=EC4899&labelColor=0b0f19" alt="Latest release" /></a>
+        <img src="https://img.shields.io/badge/Windows-11-22D3EE?style=for-the-badge&labelColor=0b0f19" alt="Windows 11" />
+      </p>
+    </td>
+  </tr>
+</table>
+
 ## Featured Focus Areas
 
 <table>
