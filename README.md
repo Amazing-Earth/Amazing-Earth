@@ -1,19 +1,19 @@
 <!--
   Amazing-Earth (@Amazing-Earth) — GitHub Profile
   Style: Cyberpunk Command Center + subtle Synthwave accents
-  Focus: Millwright · Senior Automation Technician turned Vibe Coder · AI Orchestration · Sandboxes · Industrial Software
+  Focus: Millwright · Senior Automation Technician · AI Orchestration · Sandboxes · Industrial Software
 -->
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-dark.svg" width="100%" alt="Amazing-Earth — Millwright & Senior Automation Technician turned Vibe Coder" />
+    <img src="./assets/hero-dark.svg" width="100%" alt="Amazing-Earth — Millwright & Senior Automation Technician" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Millwright+%26+Senior+Automation+Technician+turned+Vibe+Coder;AI+Agent+Orchestration+%C2%B7+Sandboxes+%C2%B7+Industrial+Software;Mechanical+%26+automation+foundation+%C2%B7+Building+real-world+tools" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Millwright+%26+Senior+Automation+Technician;AI+Agent+Orchestration+%C2%B7+Sandboxes+%C2%B7+Industrial+Software;Mechanical+%26+automation+foundation+%C2%B7+Building+real-world+tools" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@
   </a>
 </p>
 
-> Millwright & Senior Automation Technician turned Vibe Coder — combining a hands-on foundation in mechanical and industrial automation with AI coding agents, sandboxes, and rapid vibecoding to build practical tools and industrial software.
+> Millwright & Senior Automation Technician — combining a hands-on foundation in mechanical and industrial automation with AI coding agents, sandboxes, and rapid vibecoding to build practical tools and industrial software.
 >
 > - **AI Orchestration**: Coordinating agents, prompts, and tool pipelines to architect and ship working software fast.
 > - **Sandboxes & Vibecoding**: Experimenting, iterating, and validating builds safely inside isolated environments.
